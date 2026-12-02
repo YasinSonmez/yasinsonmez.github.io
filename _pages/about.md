@@ -20,11 +20,12 @@ Previously, I worked at [Waymo](https://waymo.com/), [Nissan](https://www.nissan
 
 Before Berkeley, I earned a double major in Electrical and Electronics Engineering and Physics at [Boğaziçi University](https://en.wikipedia.org/wiki/Bo%C4%9Fazi%C3%A7i_University).
 
-Research Interests:  
-- Autonomous Driving & Robotics  
-- Reinforcement Learning & Optimal Control  
-- Machine Learning for Planning  
-- Real-time Control and Optimization  
+Research Interests:
+
+- Autonomous Driving & Robotics
+- Reinforcement Learning & Optimal Control
+- Machine Learning for Planning
+- Real-time Control and Optimization
 - Learning-based controllers with safety guarantees
 
 <div align="left">
